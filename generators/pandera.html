@@ -3,16 +3,16 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Common" href="common/index.html"><link rel="prev" title="Yaml" href="yaml.html">
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Generator Feature Dashboard" href="dashboard.html"><link rel="prev" title="Yaml" href="yaml.html">
         <link rel="prefetch" href="https://linkml.io/uploads/linkml-logo_color.png" as="image">
 
-    <link rel="shortcut icon" href="https://linkml.io/uploads/linkml-logo_color-no-words.png"><!-- Generated with Sphinx 8.2.3 and Furo 2025.09.25 -->
+    <link rel="shortcut icon" href="https://linkml.io/uploads/linkml-logo_color-no-words.png"><!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
         <title>Pandera - linkml documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=580074bf" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/plot_directive.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
     <link rel="stylesheet" type="text/css" href="../_static/css/common.css?v=95000900" />
     <link rel="stylesheet" type="text/css" href="../_static/css/notebooks.css?v=1ce917dd" />
@@ -250,6 +250,8 @@
 <li class="toctree-l2"><a class="reference internal" href="json-schema.html">JSON Schema</a></li>
 <li class="toctree-l2"><a class="reference internal" href="protobuf.html">ProtoBuf</a></li>
 <li class="toctree-l2"><a class="reference internal" href="graphql.html">GraphQL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="openapi.html">OpenAPI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ossie.html">Ossie</a></li>
 <li class="toctree-l2"><a class="reference internal" href="jsonld-context.html">JSON-LD Contexts</a></li>
 <li class="toctree-l2"><a class="reference internal" href="jsonld.html">JSON-LD</a></li>
 <li class="toctree-l2"><a class="reference internal" href="rdf.html">RDF</a></li>
@@ -258,19 +260,21 @@
 <li class="toctree-l2"><a class="reference internal" href="shacl.html">SHACL</a></li>
 <li class="toctree-l2"><a class="reference internal" href="owl.html">OWL</a></li>
 <li class="toctree-l2"><a class="reference internal" href="yarrrml.html">YARRRML</a></li>
-<li class="toctree-l2"><a class="reference internal" href="markdown.html">Markdown</a></li>
 <li class="toctree-l2"><a class="reference internal" href="docgen.html">Documentation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="erdiagram.html">ER Diagrams</a></li>
-<li class="toctree-l2"><a class="reference internal" href="yuml.html">YUML</a></li>
 <li class="toctree-l2"><a class="reference internal" href="plantumlgen.html">PlantUML Diagram Generator</a></li>
 <li class="toctree-l2"><a class="reference internal" href="project-generator.html">Project Generator</a></li>
 <li class="toctree-l2"><a class="reference internal" href="python.html">Python</a></li>
 <li class="toctree-l2"><a class="reference internal" href="pydantic.html">Pydantic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="java.html">Java</a></li>
+<li class="toctree-l2"><a class="reference internal" href="golang.html">Go</a></li>
 <li class="toctree-l2"><a class="reference internal" href="typescript.html">Typescript</a></li>
 <li class="toctree-l2"><a class="reference internal" href="rust.html">Rust</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sqltable.html">SQL DDL</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sqlalchemy.html">SQL Alchemy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sqlvalidation.html">SQL Validation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bigquery.html">BigQuery DDL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="typedb.html">TypeDB / TypeQL</a></li>
 <li class="toctree-l2"><a class="reference internal" href="linkml.html">LinkML Generators</a></li>
 <li class="toctree-l2"><a class="reference internal" href="prefixmap.html">Prefix Generator</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sssom.html">SSSOM</a></li>
@@ -279,6 +283,7 @@
 <li class="toctree-l2"><a class="reference internal" href="csv.html">CSV</a></li>
 <li class="toctree-l2"><a class="reference internal" href="yaml.html">Yaml</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Pandera</a></li>
+<li class="toctree-l2"><a class="reference internal" href="dashboard.html">Generator Feature Dashboard</a></li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="common/index.html">Common</a><input aria-label="Toggle navigation of Common" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="common/build.html">Build</a></li>
 <li class="toctree-l3"><a class="reference internal" href="common/lifecycle.html">Lifecycle</a></li>
@@ -288,7 +293,7 @@
 </ul>
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../howtos/index.html">How-to Guides</a><input aria-label="Toggle navigation of How-to Guides" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="../howtos/linkml-project-cookiecutter.html">LinkML Project Cookiecutter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../howtos/linkml-project-copier.html">LinkML Project Copier Template</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../howtos/collaborative-development.html">How to run a collaborative data modeling project</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../howtos/recognize-structural-forms.html">How to recognize and work with different structural forms</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../howtos/yq-for-schemas.html">Using yq for querying and manipulating schemas</a></li>
@@ -300,18 +305,25 @@
 <li class="toctree-l2"><a class="reference internal" href="../howtos/generate-ai-prompts.html">How to Generate AI prompts</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../howtos/deprecating-elements.html">Deprecating elements while maintaining PURLs and other URIs</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../howtos/ontologies-as-values.html">Using ontology terms as values in data</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../howtos/implements-instantiates-guide.html">Implements vs Instantiates vs Inheritance: A Best Practices Guide</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../howtos/skip-logic.html">How to implement skip logic in LinkML</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../examples.html">Examples of use</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ecosystem.html">The LinkML Ecosystem</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../specifications/linkml-spec.html">LinkML specification</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../contributing/contributing.html">Contribution Guidelines</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../get-involved/index.html">Get Involved</a><input aria-label="Toggle navigation of Get Involved" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../get-involved/Community-Meetings.html">Community Meetings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../get-involved/workshops-and-presentations.html">Workshops and Presentations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../get-involved/office-hours.html">Monthly LinkML Office Hours</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../get-involved/symposium-2026.html">Virtual LinkML Symposium 2026</a><input aria-label="Toggle navigation of Virtual LinkML Symposium 2026" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get-involved/symposium-2026-schedule.html">Symposium 2026 Schedule</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get-involved/symposium-2026-abstracts.html">Symposium 2026 Abstracts</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../faq/index.html">FAQ</a><input aria-label="Toggle navigation of FAQ" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../faq/index.html">FAQ</a><input aria-label="Toggle navigation of FAQ" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../faq/general.html">FAQ: General</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../faq/why-linkml.html">FAQ: Why LinkML</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../faq/modeling.html">FAQ: Modeling</a></li>
@@ -323,18 +335,18 @@
 </ul>
 </li>
 </ul>
-<p class="caption" role="heading"><span class="caption-text">Developers guide:</span></p>
+<p class="caption" role="heading"><span class="caption-text">Schema Developers Guide:</span></p>
 <ul>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../cli/index.html">CLI</a><input aria-label="Toggle navigation of CLI" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../cli/index.html">CLI</a><input aria-label="Toggle navigation of CLI" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../cli/linkml.html"><code class="docutils literal notranslate"><span class="pre">linkml</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../cli/config.html"><code class="docutils literal notranslate"><span class="pre">linkml</span> <span class="pre">config</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cli/generate.html"><code class="docutils literal notranslate"><span class="pre">linkml</span> <span class="pre">generate</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cli/lint.html"><code class="docutils literal notranslate"><span class="pre">linkml</span> <span class="pre">lint</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cli/validate.html"><code class="docutils literal notranslate"><span class="pre">linkml</span> <span class="pre">validate</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cli/entrypoints.html">Entrypoints</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../developers/index.html">Developers guide</a><input aria-label="Toggle navigation of Developers guide" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l2"><a class="reference internal" href="../developers/organization.html">GitHub Organization</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../developers/index.html">Schema Developers Guide</a><input aria-label="Toggle navigation of Schema Developers Guide" class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" role="switch" type="checkbox"/><label for="toctree-checkbox-11"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../developers/notebooks.html">Jupyter Notebooks</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../developers/manipulating-schemas.html">Manipulating Schemas</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../developers/manage-releases.html">How to Manage Releases of your LinkML Schema</a></li>
@@ -345,15 +357,27 @@
 <li class="toctree-l2"><a class="reference internal" href="../developers/using-sql-dbs.html">Using SQL Databases</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../developers/sqlstore.html">SQLStore</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../developers/tool-developer-guide.html">Tool Implementer Guide</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../developers/contributing-code.html">Contributing Code</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../developers/deprecation.html">Deprecations</a></li>
 </ul>
 </li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../code/index.html">Code</a><input aria-label="Toggle navigation of Code" class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" role="switch" type="checkbox"/><label for="toctree-checkbox-11"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../code/index.html">Code</a><input aria-label="Toggle navigation of Code" class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" role="switch" type="checkbox"/><label for="toctree-checkbox-12"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../code/metamodel.html">MetaModel</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../code/utils.html">Utils</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../code/validator.html">Validator</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../code/deprecation.html">Deprecation Log</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../config/index.html">Configuration</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Maintainers Guide:</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../maintainers/index.html">Maintainers Guide</a><input aria-label="Toggle navigation of Maintainers Guide" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" role="switch" type="checkbox"/><label for="toctree-checkbox-13"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/contributing.html">Contribution Guidelines</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/organization.html">GitHub Organization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/contributor-hierarchy.html">Contributor Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/codeowners.html">CODEOWNERS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/deprecation.html">Deprecations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/code-of-conduct.html">Code of Conduct</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../maintainers/generator-governance.html">Generator and Validator Governance</a></li>
 </ul>
 </li>
 </ul>
@@ -402,7 +426,7 @@
 for data validation on dataframe-like objects.
 <a class="reference external" href="https://docs.pola.rs/">PolaRS</a> is a fast dataframe library.</p>
 <p>The Pandera Generator produces Pandera models using the class-based API
-using the PolaRS integration.</p>
+using the PolaRS integration. It can also produce PolaRS schemas for use in loading data.</p>
 <p>The implementation of the generator is incomplete. Because Pandera is a dataframe library,
 the first priority is implementing models of literal and nested data types and checks for single tables as shown below.
 <cite>tests/linkml/test_generators/test_panderagen.py</cite> also has an example using supported LinkML features.</p>
@@ -412,14 +436,13 @@ the first priority is implementing models of literal and nested data types and c
 <li><p>enums</p></li>
 <li><p>constraints: required, pattern, minimum_value, maximum_value, multivalued</p></li>
 <li><p>inlining: nested single-valued objects, lists of literals, lists of objects</p></li>
-<li><p><strong>note:</strong> nested dictionary collections (including ‘simple’ dicts) inlining is inefficient and incomplete, use inlined-as-list instead.</p></li>
 </ul>
 <p>Future priorities that are currently not supported include:</p>
 <ul class="simple">
 <li><p>foreign key association to other tables</p></li>
 <li><p>model and slot inheritance</p></li>
 <li><p>aliases</p></li>
-<li><p>different target dataframe libraries</p></li>
+<li><p>additional target dataframe libraries</p></li>
 </ul>
 <section id="example">
 <h3>Example<a class="headerlink" href="#example" title="Link to this heading">¶</a></h3>
@@ -576,11 +599,24 @@ the first priority is implementing models of literal and nested data types and c
 </pre></div>
 </div>
 </section>
+<section id="columns-named-after-python-keywords">
+<h3>Columns named after Python keywords<a class="headerlink" href="#columns-named-after-python-keywords" title="Link to this heading">¶</a></h3>
+<p>In the class-based model, a column named after a Python keyword, such as <code class="docutils literal notranslate"><span class="pre">from</span></code>, gets an
+attribute with a trailing underscore. The attribute keeps the column name as its alias, so
+dataframes still use the column <code class="docutils literal notranslate"><span class="pre">from</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">from_</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Date</span><span class="p">]</span> <span class="o">=</span> <span class="n">pla</span><span class="o">.</span><span class="n">Field</span><span class="p">(</span><span class="n">alias</span><span class="o">=</span><span class="s2">&quot;from&quot;</span><span class="p">,</span> <span class="n">nullable</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>A class cannot have both a column named after a keyword and a column named like its attribute,
+such as <code class="docutils literal notranslate"><span class="pre">from</span></code> and <code class="docutils literal notranslate"><span class="pre">from_</span></code>. The generator reports an error for it. The polars schema names
+its columns with strings, so it accepts both.</p>
+</section>
 </section>
 <section id="command-line">
 <h2>Command Line<a class="headerlink" href="#command-line" title="Link to this heading">¶</a></h2>
 <section id="gen-pandera">
 <h3>gen-pandera<a class="headerlink" href="#gen-pandera" title="Link to this heading">¶</a></h3>
+<p>Generate Pandera classes to represent a LinkML model</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>gen-pandera<span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span><span class="w"> </span>YAMLFILE
 </pre></div>
 </div>
@@ -592,21 +628,38 @@ the first priority is implementing models of literal and nested data types and c
 </dd></dl>
 
 <dl class="std option">
+<dt class="sig sig-object std" id="cmdoption-gen-pandera-mergeimports">
+<span id="cmdoption-gen-pandera-no-mergeimports"></span><span class="sig-name descname"><span class="pre">--mergeimports</span></span><span class="sig-prename descclassname"></span><span class="sig-prename descclassname"><span class="pre">,</span> </span><span class="sig-name descname"><span class="pre">--no-mergeimports</span></span><span class="sig-prename descclassname"></span><a class="headerlink" href="#cmdoption-gen-pandera-mergeimports" title="Link to this definition">¶</a></dt>
+<dd><p>Merge imports into source file. Forwarded to the underlying <code class="docutils literal notranslate"><span class="pre">DataframeGenerator</span></code> (and the SchemaLoader used to materialize the metamodel) so <code class="docutils literal notranslate"><span class="pre">gen-pandera</span></code> accepts the same flag every other LinkML generator CLI does.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Default<span class="colon">:</span></dt>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">True</span></code></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="std option">
 <dt class="sig sig-object std" id="cmdoption-gen-pandera-generator-class">
 <span class="sig-name descname"><span class="pre">--generator-class</span></span><span class="sig-prename descclassname"> <span class="pre">&lt;generator_class&gt;</span></span><a class="headerlink" href="#cmdoption-gen-pandera-generator-class" title="Link to this definition">¶</a></dt>
-<dd><p>Generator class to use. Options: [‘PanderaDataframeGenerator’, ‘PolarsSchemaDataframeGenerator’]</p>
+<dd><p>Generator class to use. Options: [‘PanderaDataframeGenerator’, ‘PolarsSchemaDataframeGenerator’] (not used with –package)</p>
 </dd></dl>
 
 <dl class="std option">
 <dt class="sig sig-object std" id="cmdoption-gen-pandera-template-file">
 <span class="sig-name descname"><span class="pre">--template-file</span></span><span class="sig-prename descclassname"> <span class="pre">&lt;template_file&gt;</span></span><a class="headerlink" href="#cmdoption-gen-pandera-template-file" title="Link to this definition">¶</a></dt>
-<dd><p>Optional jinja2 template to use for class generation</p>
+<dd><p>Optional jinja2 template to use for class generation (not used with –package)</p>
 </dd></dl>
 
 <dl class="std option">
 <dt class="sig sig-object std" id="cmdoption-gen-pandera-template-path">
 <span class="sig-name descname"><span class="pre">--template-path</span></span><span class="sig-prename descclassname"> <span class="pre">&lt;template_path&gt;</span></span><a class="headerlink" href="#cmdoption-gen-pandera-template-path" title="Link to this definition">¶</a></dt>
-<dd><p>Optional jinja2 template directory within module</p>
+<dd><p>Optional jinja2 template directory within module (not used with –package)</p>
+</dd></dl>
+
+<dl class="std option">
+<dt class="sig sig-object std" id="cmdoption-gen-pandera-package">
+<span class="sig-name descname"><span class="pre">--package</span></span><span class="sig-prename descclassname"> <span class="pre">&lt;package&gt;</span></span><a class="headerlink" href="#cmdoption-gen-pandera-package" title="Link to this definition">¶</a></dt>
+<dd><p>Package name where relevant for generated class files</p>
 </dd></dl>
 
 <p class="rubric">Arguments</p>
@@ -617,12 +670,54 @@ the first priority is implementing models of literal and nested data types and c
 </dd></dl>
 
 </section>
+<p>The Python code is written to a package directory if the <cite>–package</cite> command line option is provided.
+Otherwise the code is written to the console if only generation of a single module is specified.</p>
+</section>
+<section id="usage-example">
+<h2>Usage Example<a class="headerlink" href="#usage-example" title="Link to this heading">¶</a></h2>
+<p>Generate the package from tutorial 01 using the <cite>gen-pandera</cite> command
+Command-line options are under active development and are likely to change.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># recommended is to generate a package with all schema forms</span>
+gen-pandera<span class="w"> </span>--package<span class="w"> </span>personinfo<span class="w"> </span>examples/tutorial/tutorial01/personinfo.yaml
+
+<span class="c1"># alternatively you can generate the schemas individually using the --template-path and --template-file arguments</span>
+<span class="c1"># instead of --package</span>
+gen-pandera<span class="w"> </span>--template-path<span class="w"> </span>panderagen_polars_schema<span class="w"> </span>--template-file<span class="w"> </span>polars_schema.jinja2<span class="w"> </span>examples/tutorial/tutorial01/personinfo.yaml<span class="w"> </span>&gt;<span class="w"> </span>personinfo_panderagen_polars_schema.py
+
+<span class="c1"># the panderagen schema is the default, but note that it depends on the polars schema</span>
+gen-pandera<span class="w"> </span>examples/tutorial/tutorial01/personinfo.yaml<span class="w"> </span>&gt;<span class="w"> </span>personinfo_panderagen_class_based.py
+</pre></div>
+</div>
+<p>Run an example program to create a one row dataframe and validate it.
+No exceptions are raised because the data matches the model.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_polars_schema</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">personinfo_pl</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_class_based</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">personinfo_pa</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">polars</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pl</span>
+
+<span class="c1"># generated schema is more reliable than PolaRS inferred schema</span>
+<span class="n">dataframe</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+  <span class="p">[</span>
+      <span class="p">{</span>
+      <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;ORCID:1234&quot;</span><span class="p">,</span>
+      <span class="s2">&quot;full_name&quot;</span><span class="p">:</span> <span class="s2">&quot;Clark Kent&quot;</span><span class="p">,</span>
+      <span class="s2">&quot;age&quot;</span><span class="p">:</span> <span class="s2">&quot;32&quot;</span><span class="p">,</span>
+      <span class="s2">&quot;phone&quot;</span><span class="p">:</span> <span class="s2">&quot;555-555-5555&quot;</span>
+      <span class="p">}</span>
+  <span class="p">],</span>
+  <span class="n">schema</span> <span class="o">=</span> <span class="n">personinfo_pl</span><span class="o">.</span><span class="n">Person</span>
+<span class="p">)</span>
+
+<span class="c1"># Pandera validation supports more LinkML features than PolaRS.</span>
+<span class="c1"># Would throw an exception if validation failed.</span>
+<span class="n">personinfo_pa</span><span class="o">.</span><span class="n">Person</span><span class="o">.</span><span class="n">validate</span><span class="p">(</span><span class="n">dataframe</span><span class="p">)</span>
+</pre></div>
+</div>
 </section>
 <section id="generator">
 <h2>Generator<a class="headerlink" href="#generator" title="Link to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="linkml.generators.panderagen.PanderaDataframeGenerator">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">linkml.generators.panderagen.</span></span><span class="sig-name descname"><span class="pre">PanderaDataframeGenerator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">~typing.TextIO</span> <span class="pre">|</span> <span class="pre">~linkml_runtime.linkml_model.meta.SchemaDefinition</span> <span class="pre">|</span> <span class="pre">Generator</span> <span class="pre">|</span> <span class="pre">~pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">schemaview:</span> <span class="pre">~linkml_runtime.utils.schemaview.SchemaView</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metadata:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">useuris:</span> <span class="pre">bool</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_level:</span> <span class="pre">int</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">30</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mergeimports:</span> <span class="pre">bool</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source_file_date:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source_file_size:</span> <span class="pre">int</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">logger:</span> <span class="pre">~logging.Logger</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose:</span> <span class="pre">bool</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">namespaces:</span> <span class="pre">~linkml_runtime.utils.namespaces.Namespaces</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">directory_output:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_dir:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metamodel_name_map:</span> <span class="pre">dict[str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str]</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">importmap:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">~collections.abc.Mapping[str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str]</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">emit_prefixes:</span> <span class="pre">set[str]</span> <span class="pre">=</span> <span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metamodel:</span> <span class="pre">~linkml.utils.schemaloader.SchemaLoader</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stacktrace:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">include:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">~pathlib.Path</span> <span class="pre">|</span> <span class="pre">~linkml_runtime.linkml_model.meta.SchemaDefinition</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">template_file:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">package:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">'example'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">TYPE_MAP:</span> <span class="pre">dict</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">template_path:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gen_classvars:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gen_slots:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">genmeta:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">emit_metadata:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">roll_up_slots:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">backing_form:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">'serialization'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inline_validator_mixin:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coerce:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/linkml/generators/panderagen/pandera/pandera_dataframe_generator.html#PanderaDataframeGenerator"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#linkml.generators.panderagen.PanderaDataframeGenerator" title="Link to this definition">¶</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">linkml.generators.panderagen.</span></span><span class="sig-name descname"><span class="pre">PanderaDataframeGenerator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schema:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">~typing.TextIO</span> <span class="pre">|</span> <span class="pre">~linkml_runtime.linkml_model.meta.SchemaDefinition</span> <span class="pre">|</span> <span class="pre">Generator</span> <span class="pre">|</span> <span class="pre">~pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">schemaview:</span> <span class="pre">~linkml_runtime.utils.schemaview.SchemaView</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metadata:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">include_generation_date:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">useuris:</span> <span class="pre">bool</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_level:</span> <span class="pre">int</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">30</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mergeimports:</span> <span class="pre">bool</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source_file_date:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source_file_size:</span> <span class="pre">int</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">logger:</span> <span class="pre">~logging.Logger</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose:</span> <span class="pre">bool</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">namespaces:</span> <span class="pre">~linkml_runtime.utils.namespaces.Namespaces</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">&lt;property</span> <span class="pre">object&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">directory_output:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_dir:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metamodel_name_map:</span> <span class="pre">dict[str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str]</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">importmap:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">~collections.abc.Mapping[str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str]</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">emit_prefixes:</span> <span class="pre">set[str]</span> <span class="pre">=</span> <span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metamodel:</span> <span class="pre">~linkml.utils.schemaloader.SchemaLoader</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stacktrace:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">include:</span> <span class="pre">str</span> <span class="pre">|</span> <span class="pre">~pathlib.Path</span> <span class="pre">|</span> <span class="pre">~linkml_runtime.linkml_model.meta.SchemaDefinition</span> <span class="pre">|</span> <span class="pre">None</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">template_file:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">true_enums:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_aliases:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">package:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">'example'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">TYPE_MAP:</span> <span class="pre">dict</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">template_path:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gen_classvars:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gen_slots:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">genmeta:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">emit_metadata:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">roll_up_slots:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">backing_form:</span> <span class="pre">str</span> <span class="pre">=</span> <span class="pre">'serialization'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inline_validator_mixin:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coerce:</span> <span class="pre">bool</span> <span class="pre">=</span> <span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/linkml/generators/panderagen/pandera/pandera_dataframe_generator.html#PanderaDataframeGenerator"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#linkml.generators.panderagen.PanderaDataframeGenerator" title="Link to this definition">¶</a></dt>
 <dd><p>Generates Pandera python classes from a LinkML schema.</p>
 <p>Status: incompletely implemented</p>
 <p>Two styles are supported:</p>
@@ -630,6 +725,13 @@ the first priority is implementing models of literal and nested data types and c
 <li><p>class-based</p></li>
 <li><p>schema-based (not implemented)</p></li>
 </ul>
+<dl class="py method">
+<dt class="sig sig-object py" id="linkml.generators.panderagen.PanderaDataframeGenerator.append_slots">
+<span class="sig-name descname"><span class="pre">append_slots</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">schemaview_class</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="../code/metamodel.html#linkml_runtime.linkml_model.meta.ClassDefinition" title="linkml_runtime.linkml_model.meta.ClassDefinition"><span class="pre">ClassDefinition</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">ooclass</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">DataframeClass</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="reference internal" href="../_modules/linkml/generators/panderagen/pandera/pandera_dataframe_generator.html#PanderaDataframeGenerator.append_slots"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#linkml.generators.panderagen.PanderaDataframeGenerator.append_slots" title="Link to this definition">¶</a></dt>
+<dd><p>Append slots to the class. A class cannot have both a column named after a Python keyword, such as
+<code class="docutils literal notranslate"><span class="pre">from</span></code>, and a column <code class="docutils literal notranslate"><span class="pre">from_</span></code>, because the class-based model gives both the attribute <code class="docutils literal notranslate"><span class="pre">from_</span></code>.</p>
+</dd></dl>
+
 <dl class="py method">
 <dt class="sig sig-object py" id="linkml.generators.panderagen.PanderaDataframeGenerator.make_multivalued">
 <em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">make_multivalued</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">range</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></span><a class="reference internal" href="../_modules/linkml/generators/panderagen/pandera/pandera_dataframe_generator.html#PanderaDataframeGenerator.make_multivalued"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#linkml.generators.panderagen.PanderaDataframeGenerator.make_multivalued" title="Link to this definition">¶</a></dt>
@@ -642,68 +744,113 @@ the first priority is implementing models of literal and nested data types and c
 <section id="templates">
 <h2>Templates<a class="headerlink" href="#templates" title="Link to this heading">¶</a></h2>
 <p>The panderagen module uses a templating system that allows generating different target APIs.
-The only template currently provided is the default <cite>panderagen_class_based</cite> template.</p>
-<p>The <a class="reference internal" href="#linkml.generators.panderagen.PanderaDataframeGenerator" title="linkml.generators.panderagen.PanderaDataframeGenerator"><code class="xref py py-class docutils literal notranslate"><span class="pre">PanderaDataframeGenerator</span></code></a> then serves as a translation layer between
-the source models from <code class="xref py py-mod docutils literal notranslate"><span class="pre">linkml_runtime</span></code> and the target models under
+The currently provided templates are the default <cite>panderagen_class_based</cite> template and <cite>panderagen_polars_schema</cite>.</p>
+<p>Subclasses of <code class="xref py py-class docutils literal notranslate"><span class="pre">DataframeGenerator</span></code> serve as a translation layer between
+the source models and schema view from <code class="xref py py-mod docutils literal notranslate"><span class="pre">linkml_runtime</span></code> and the target models under
 <code class="xref py py-mod docutils literal notranslate"><span class="pre">panderagen</span></code> , making clear what is needed to generate
 schema code as well as what parts of the linkml metamodel are supported.</p>
 </section>
-<section id="additional-notes">
-<h2>Additional Notes<a class="headerlink" href="#additional-notes" title="Link to this heading">¶</a></h2>
+<section id="pandera-custom-checks">
+<h2>Pandera Custom Checks<a class="headerlink" href="#pandera-custom-checks" title="Link to this heading">¶</a></h2>
 <p>When possible the Pandera Generator implements LinkML constraints directly as Pandera checks.
 Support for nested columns uses Pandera custom checks to first isolate the nested column
-and then recursvely call Pandera validation.</p>
-<p>The Python code is currently output to the console.
-The generated class depends on helper methods in the LinkML library at runtime to perform nested checks.</p>
+and then recursively call Pandera validation.</p>
+<p>The generated Pandera class depends on helper methods in the LinkML library at runtime to perform nested checks.</p>
 </section>
-<section id="usage-example">
-<h2>Usage Example<a class="headerlink" href="#usage-example" title="Link to this heading">¶</a></h2>
-<p>Generate the class from tutorial 01 using the <cite>gen-pandera</cite> command</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>gen-pandera<span class="w"> </span>examples/tutorial/tutorial01/personinfo.yaml<span class="w"> </span>&gt;<span class="w"> </span>personinfo_pandera.py
-</pre></div>
-</div>
-<p>Run an example program to create a one row dataframe and validate it.
-No exceptions are raised because the data matches the model.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">personinfo_pandera</span><span class="w"> </span><span class="kn">import</span> <span class="n">Person</span>
+<section id="validation-and-lazyframes">
+<h2>Validation and Lazyframes<a class="headerlink" href="#validation-and-lazyframes" title="Link to this heading">¶</a></h2>
+<p>Pandera validation can operate on lazyframes or dataframes. However when a lazyframe is validated,
+checks that require collection are not run. In general this means only schema-level checks are performed on lazyframes.
+The <code class="xref py py-class docutils literal notranslate"><span class="pre">LinkmlPanderaValidator</span></code> checks whether it is validating a dataframe or lazyframe and maintains
+the same form when making nested validation calls.</p>
+</section>
+<section id="inlined-dictionary-handling">
+<h2>Inlined Dictionary Handling<a class="headerlink" href="#inlined-dictionary-handling" title="Link to this heading">¶</a></h2>
+<p>Many dataframe libraries do not handle dictionaries efficiently. Inlining objects as lists is an efficient alternative.
+The pandera generator supports transforming dictionaries to lists either at load time (preferred) or at validation time.</p>
+<p>The implementation of the load-time transform makes use of several generated schemas:
+- PolaRS serialized form
+- PolaRS loaded form
+- Pandera serialized form
+- Pandera loaded form</p>
+<p>The PolaRS serialized form represents any inlined dictionary as an opaque pl.Object.
+This schema is compatible with loading dataframes using <cite>polars.read_json</cite> or <cite>pl.DataFrame()</cite>.
+The PolaRS loaded form uses lists rather than dictionaries for inlining.
+To transform between the forms, the pandera generator can also generate a load transform module.
+The transform currently only implements the load direction.
+The generator also generates serialized and loaded forms of the Pandera schema.</p>
+<p>Not all of these schemas are needed for every application. The example below shows
+how to use all of them to load a python object into a dataframe. Note the specific model
+does not actually contain dictionary forms that require a transform.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_class_based</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pcb</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_polars_schema_loaded</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">ppsl</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_polars_schema_transform</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">ppst</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_polars_schema</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pps</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">personinfo.panderagen_schema_loaded</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">psl</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">polars</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pl</span>
 
-<span class="n">dataframe</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
-  <span class="p">[</span>
+<span class="c1"># some of the schema forms have informative string representations</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Panderagen (serialized): </span><span class="si">{</span><span class="n">pcb</span><span class="o">.</span><span class="n">Person</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Panderagen (loaded): </span><span class="si">{</span><span class="n">psl</span><span class="o">.</span><span class="n">Person</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;PolaRS load transform: </span><span class="si">{</span><span class="n">ppst</span><span class="o">.</span><span class="n">Person</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;PolaRS schema (serialized): </span><span class="si">{</span><span class="n">pps</span><span class="o">.</span><span class="n">Person</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;PolaRS schema (loaded): </span><span class="si">{</span><span class="n">ppsl</span><span class="o">.</span><span class="n">Person</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="n">p</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
       <span class="p">{</span>
-      <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;ORCID:1234&quot;</span><span class="p">,</span>
-      <span class="s2">&quot;full_name&quot;</span><span class="p">:</span> <span class="s2">&quot;Clark Kent&quot;</span><span class="p">,</span>
-      <span class="s2">&quot;age&quot;</span><span class="p">:</span> <span class="s2">&quot;32&quot;</span><span class="p">,</span>
-      <span class="s2">&quot;phone&quot;</span><span class="p">:</span> <span class="s2">&quot;555-555-5555&quot;</span>
+        <span class="s2">&quot;full_name&quot;</span><span class="p">:</span> <span class="s2">&quot;Old Joe Clark&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;age&quot;</span><span class="p">:</span> <span class="mi">23</span>
       <span class="p">}</span>
-  <span class="p">]</span>
+    <span class="p">],</span>
+    <span class="n">schema</span><span class="o">=</span><span class="n">pps</span><span class="o">.</span><span class="n">Person</span>
 <span class="p">)</span>
-<span class="n">Person</span><span class="o">.</span><span class="n">validate</span><span class="p">(</span><span class="n">dataframe</span><span class="p">)</span>
+<span class="n">pcb</span><span class="o">.</span><span class="n">Person</span><span class="o">.</span><span class="n">validate</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
+
+<span class="n">p_loaded</span> <span class="o">=</span> <span class="n">ppst</span><span class="o">.</span><span class="n">Person</span><span class="p">()</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
+<span class="n">psl</span><span class="o">.</span><span class="n">Person</span><span class="o">.</span><span class="n">validate</span><span class="p">(</span><span class="n">p_loaded</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
 <section id="development-notes">
 <h2>Development Notes<a class="headerlink" href="#development-notes" title="Link to this heading">¶</a></h2>
-<p>This generator primarily supports Pandera, which is a validator. The underlying dataframe libraries are only partially supported.
-As a consequence, loading data from many of the unit tests (into a dataframe format) can be challenging when the library
-does not support some of the LinkML conventions. These include ‘simple’ dict inlining and polymorphism from row to row.</p>
+<p>This generator supports Pandera, which is a validator. To assist with loading or constructing dataframes that conform to the model,
+the underlying PolaRS dataframe schema is also generated. Transforming the forms found in the unit tests and existing models are also
+prioritized in future development.</p>
 <p>Following nested objects (and eventually foreign-key associations) relies on using PolaRS expressions API for efficiency.
 These may make greater use of the Narwhals API for more general support of additional dataframe libraries in the future.</p>
+</section>
+<section id="testing">
+<h2>Testing<a class="headerlink" href="#testing" title="Link to this heading">¶</a></h2>
+<p>The panderagen package is tested against the subset of the LinkML compliance tests
+that it currently implements. There is also a specific test for the generator that
+emphasizes the dataframe nature of the validation.</p>
+<p>To test panderagen compliance use the <cite>-m panderagen</cite> pytest mark. Use <cite>-m dataframe_polars_schema</cite> for the PolaRS compliance.</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>pytest<span class="w"> </span>-m<span class="w"> </span>panderagen<span class="w"> </span>tests/linkml/test_compliance
+pytest<span class="w"> </span>-m<span class="w"> </span>dataframe_polars_schema<span class="w"> </span>tests/linkml/test_compliance
+</pre></div>
+</div>
+<p>In the tests, the optional LinkML dependencies such as NumPy, PolaRS, and Pandera
+are wrapped in test fixtures and imported using pytest.importorskip.
+This prevents test collection errors and skips the tests when the optional packages
+are not installed.</p>
 </section>
 <section id="future-roadmap">
 <h2>Future Roadmap<a class="headerlink" href="#future-roadmap" title="Link to this heading">¶</a></h2>
 <p>The following major features need to be prioritized</p>
 <ul class="simple">
+<li><p>ability to generate a schema from examples/PersonSchema/personinfo.yaml</p></li>
 <li><p>Foreign key associations</p></li>
+<li><p>Expand the transformer model to support literal types (datetime cases) and boolean constraints.</p></li>
 <li><p>Model and slot inheritance, including abstract models</p></li>
-<li><p>Make transformer module more general rather than performing operations only at validation time.</p></li>
 <li><p>Generalize support for additional dataframe libraries
-- PolaRS independent of Pandera to help loading tables prior to validation
 - Parquet/PyArrow storage formats
 - PySpark (also supported by Pandera)
-- Narwhals (general dataframe API wrapper)</p></li>
+- Narwhals (general dataframe API wrapper)
+- Ibis (portable dataframe library)</p></li>
 <li><p>Improve modularity
 - leverage and align with existing linkml-runtime modules and tables</p></li>
-<li><p>Conversion mechanism (loaders) for models using inlined-as-dictionary and inlined-as-simple-dict forms to inlined-as-list.</p></li>
 <li><p>Top-level validator cli tool under linkml/validators</p></li>
 <li><p>Ability to use the generated Pandera without a runtime LinkML dependency.</p></li>
 <li><p>Cardinality checks over entire dataframe columns</p></li>
@@ -716,12 +863,12 @@ These may make greater use of the Narwhals API for more general support of addit
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="common/index.html">
+          <a class="next-page" href="dashboard.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Common</div>
+                <div class="title">Generator Feature Dashboard</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
@@ -740,7 +887,7 @@ These may make greater use of the Narwhals API for more general support of addit
         <div class="bottom-of-page">
           <div class="left-details">
             <div class="copyright">
-                Copyright &#169; 2021-2024, LinkML Authors
+                Copyright &#169; 2021-2026, LinkML Authors
             </div>
             Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
             
@@ -769,20 +916,24 @@ These may make greater use of the Narwhals API for more general support of addit
 <li><a class="reference internal" href="#">Pandera</a><ul>
 <li><a class="reference internal" href="#overview">Overview</a><ul>
 <li><a class="reference internal" href="#example">Example</a></li>
+<li><a class="reference internal" href="#columns-named-after-python-keywords">Columns named after Python keywords</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#command-line">Command Line</a><ul>
 <li><a class="reference internal" href="#gen-pandera">gen-pandera</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#usage-example">Usage Example</a></li>
 <li><a class="reference internal" href="#generator">Generator</a><ul>
 <li><a class="reference internal" href="#linkml.generators.panderagen.PanderaDataframeGenerator"><code class="docutils literal notranslate"><span class="pre">PanderaDataframeGenerator</span></code></a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#templates">Templates</a></li>
-<li><a class="reference internal" href="#additional-notes">Additional Notes</a></li>
-<li><a class="reference internal" href="#usage-example">Usage Example</a></li>
+<li><a class="reference internal" href="#pandera-custom-checks">Pandera Custom Checks</a></li>
+<li><a class="reference internal" href="#validation-and-lazyframes">Validation and Lazyframes</a></li>
+<li><a class="reference internal" href="#inlined-dictionary-handling">Inlined Dictionary Handling</a></li>
 <li><a class="reference internal" href="#development-notes">Development Notes</a></li>
+<li><a class="reference internal" href="#testing">Testing</a></li>
 <li><a class="reference internal" href="#future-roadmap">Future Roadmap</a></li>
 </ul>
 </li>
@@ -799,6 +950,6 @@ These may make greater use of the Narwhals API for more general support of addit
     <script src="../_static/doctools.js?v=9bcbadda"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     </body>
 </html>

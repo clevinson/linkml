@@ -3,8 +3,7 @@
 LinkML is fully described by a *metamodel* that is itself described in LinkML
 
 - [linkml-model repo](https://github.com/linkml/linkml-model/)
-- [linkml-model documentation](https://linkml.io/linkml-model/docs/)
-- [Part 3](https://linkml.io/linkml-model/docs/specification/03schemas/) of specification
+- [LinkML metamodel source](https://github.com/linkml/linkml-model/tree/main/linkml_model/model/schema)
 
 ## Metamodel Versioning scheme
 
@@ -42,7 +41,6 @@ These are tagged as pre-releases on GitHub
 For complete release notes tied to patch releases, see the release notes on GitHub:
 
 - https://github.com/linkml/linkml-model/releases
-- https://github.com/linkml/linkml-runtime/releases
 - https://github.com/linkml/linkml/releases
 
 ### LinkML-Model 1.3
